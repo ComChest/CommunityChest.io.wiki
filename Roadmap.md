@@ -12,7 +12,7 @@
 
 ## 0.1 (March 2021)
 * Website (CommunityChest.io)
-  * Basic functionality in place to
+  * Basic functionality in place to explain project and coordinate volunteers
 * Safe
   * Veracrypt encrypting PII on server and loading PII/OFAC hashes to create Vault
 * Vault 
