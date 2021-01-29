@@ -2,7 +2,7 @@
 
 ## 0.2 (May 2020)
 * HQ
-  * Julia/Genie API operational with Vault and Ledger
+  * Julia/Genie API operational with CITO, Ledger and Vault 
   * ETF libraries from OpenACH and Moov.io operational
 * Ledger
   * Postgres Database Operational with basic credit union accounting
