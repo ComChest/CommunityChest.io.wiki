@@ -3,7 +3,7 @@
 ## 0.2 (May 2021)
 * HQ
   * Julia/Genie API operational with CITO, Ledger and Vault 
-  * ETF libraries from OpenACH and Moov.io operational
+  * Installed EFT libraries from OpenACH and Moov.io
 * Ledger
   * Postgres Database Operational with basic credit union accounting
 * Client
