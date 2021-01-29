@@ -1,6 +1,6 @@
 ### Roadmap
 
-## 0.2 (May 2020)
+## 0.2 (May 2021)
 * HQ
   * Julia/Genie API operational with CITO, Ledger and Vault 
   * ETF libraries from OpenACH and Moov.io operational
@@ -10,7 +10,7 @@
   * Dart XMPP libraries working for XML IO and Proof of Concept OMEMO end-to-end encryption
 
 
-## 0.1 (March 2020)
+## 0.1 (March 2021)
 * Website (CommunityChest.io)
   * Basic functionality in place to
 * Safe
