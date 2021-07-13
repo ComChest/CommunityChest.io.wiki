@@ -1,7 +1,10 @@
 ### Roadmap
+## 0.1 (2022)
+* Incorporate OpenACH and Moov.io with [EFT](https://github.com/ComChest/EFT) repository
+
 ## 0.04 (December 2021)
 * UI For ComChest Client
-* Installed EFT libraries from Moov.io
+
 
 ## 0.03 (September 2021)
 * Ledger
@@ -15,9 +18,9 @@
 * Vault 
   * SQLite configured to load from Safe and Rust API that can accept payloads from Ledger and HQ online
 * CITO 
-  * XMPP EJabberd Server fully operational for @AmericanKulak.org and 2021 plan complete for @CommunityChest.io
+  * XMPP EJabberd Server fully operational for @akcu.org
 
 ## 0.01 (March 2021)
-* Website CommunityChest.io
+* Launch CommunityChest.io Website
 * Vault: Schema Complete
 * CITO: XMPP EJabberd Server fully operational for @akcu.org
